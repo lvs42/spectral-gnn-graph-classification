@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (downloaded automatically by PyTorch Geometric)
+data/
+notebooks/data/
+
+# Model weights / checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
