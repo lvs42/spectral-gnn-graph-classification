@@ -117,7 +117,7 @@ jupyter notebook notebooks/01_MUTAG.ipynb
 
 ### Licencia
 
-PENDIENTE.
+Código bajo licencia [MIT](LICENSE).
 
 ---
 
@@ -234,4 +234,4 @@ jupyter notebook notebooks/01_MUTAG.ipynb
 
 ### License
 
-PENDING.
+Code released under the [MIT License](LICENSE).
